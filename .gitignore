@@ -1,0 +1,10 @@
+*.log
+*.pyc
+.DS_Store
+.env
+.playwright-mcp/
+.venv-tools/
+.venv/
+__pycache__/
+data/
+jobs/

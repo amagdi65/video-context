@@ -1,0 +1,9 @@
+.venv/
+.venv-tools/
+jobs/
+data/
+__pycache__/
+**/__pycache__/
+*.pyc
+.git/
+.env
